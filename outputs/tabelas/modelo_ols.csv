@@ -1,0 +1,7 @@
+,coeficiente,erro_padrao,t,p_valor,significativo_5%
+Intercept,-105.9285,6.3137,-16.7775,0.0,sim
+C(aditivo)[T.Nano-alumina],-1.4294,0.302,-4.7337,0.0,sim
+C(aditivo)[T.Nano-TiO₂],-2.4765,0.3072,-8.0619,0.0,sim
+densidade,65.5772,3.2554,20.1444,0.0,sim
+temperatura,0.1454,0.0113,12.8975,0.0,sim
+concentracao,-5.0012,1.5513,-3.2238,0.0015,sim
